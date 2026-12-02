@@ -1,0 +1,15 @@
+<div class="donation-box">
+
+    <h3>Bank Transfer Donation</h3>
+
+    <p>
+        You can support the work of the Kurdish Women Society by making a bank transfer using the details below.
+    </p>
+
+    <div class="bank-details">
+        <p><strong>Account Name:</strong> Kurdish Women Society CIC</p>
+        <p><strong>Bank:</strong> [Co-operative]</p>
+        <p><strong>Sort Code:</strong> 08-92-99</p>
+        <p><strong>Account Number:</strong> 67554146</p>
+        <p><strong>Reference:</strong> Donation</p>
+    </div>
