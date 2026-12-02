@@ -172,3 +172,85 @@ background-color: #162a85;
         height: 140px;
     }
 }
+/* DONATION & SPONSORSHIP STYLES */
+
+.bank-details {
+    background-color: #FFFFFF;
+    border-left: 5px solid #0B1762;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(11, 23, 98, 0.15);
+}
+
+.bank-details p {
+    margin: 10px 0;
+    color: #0B1762;
+}
+
+.donate-btn {
+    display: inline-block;
+    background-color: #0B1762;
+    color: #C0C0C0;
+    text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 5px;
+    font-weight: bold;
+    margin-top: 15px;
+    transition: 0.3s ease;
+}
+
+.donate-btn:hover {
+    background-color: #162a85;
+    color: #FFFFFF;
+}
+
+.donation-card {
+    background-color: #FFFFFF;
+    padding: 25px;
+    border-radius: 10px;
+    margin-top: 25px;
+    box-shadow: 0 3px 10px rgba(11, 23, 98, 0.15);
+}
+
+.donation-card h2 {
+    color: #0B1762;
+    margin-top: 0;
+}
+
+.donation-card ul {
+    color: #0B1762;
+    line-height: 1.8;
+}
+
+.sponsor-card {
+    background-color: #FFFFFF;
+    padding: 25px;
+    border-radius: 10px;
+    margin-top: 25px;
+    box-shadow: 0 3px 10px rgba(11, 23, 98, 0.15);
+}
+
+.sponsor-card h3 {
+    color: #0B1762;
+    margin-top: 0;
+}
+
+.sponsor-card:hover {
+    transform: translateY(-3px);
+    transition: 0.3s ease;
+}
+
+@media (max-width: 768px) {
+
+    .bank-details,
+    .donation-card,
+    .sponsor-card {
+        padding: 20px;
+    }
+
+    .donate-btn {
+        display: block;
+        text-align: center;
+    }
+}
